@@ -4842,5 +4842,15 @@
     "priority": 2,
     "mode": "manual",
     "notes": "Apply; YC directory listing + Launch YC."
+  },
+  {
+    "id": "rankinpublic",
+    "name": "RankInPublic",
+    "category": "Launch Platform",
+    "url": "https://rankinpublic.xyz",
+    "pricing": "free",
+    "priority": 1,
+    "mode": "form",
+    "notes": "DR 55 startup & SaaS launch directory with zero-auth Agent API (POST /api/agent/submit) and remote MCP server (/api/mcp)."
   }
 ]
